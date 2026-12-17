@@ -1,17 +1,40 @@
 {
   "players": {
-    "4db65349-1847-4d4d-88f5-8c9027fcdb43": ["*"],
-    "54ee12bc-4606-45fa-a935-79bd70735438": ["L Cloak", "Frost Cloak", "Aurora", "Ripple", "Drift"],
-    "qlust": ["L Cloak", "Frost Cloak", "Aurora", "Ripple", "Drift"],
-    "3a802836-8c53-4140-890d-9838792f49af": ["Midnight Moon"],
-    "01574342-9f58-45ae-bb4a-5bc0cd951c36": ["Midnight Moon", "Cliffside"],
-    "raizyyy_": ["Midnight Moon", "Cliffside"]
+    "4db65349-1847-4d4d-88f5-8c9027fcdb43": [
+      "*"
+    ],
+    "54ee12bc-4606-45fa-a935-79bd70735438": [
+      "L Cloak",
+      "Frost Cloak",
+      "Aurora",
+      "Ripple",
+      "Drift"
+    ],
+    "qlust": [
+      "L Cloak",
+      "Frost Cloak",
+      "Aurora",
+      "Ripple",
+      "Drift"
+    ],
+    "3a802836-8c53-4140-890d-9838792f49af": [
+      "Midnight Moon"
+    ],
+    "01574342-9f58-45ae-bb4a-5bc0cd951c36": [
+      "Midnight Moon",
+      "Cliffside"
+    ],
+    "raizyyy_": [
+      "Midnight Moon",
+      "Cliffside"
+    ]
   },
   "emotes": {
-    "4db65349-1847-4d4d-88f5-8c9027fcdb43": ["*"]
+    "4db65349-1847-4d4d-88f5-8c9027fcdb43": [
+      "*"
+    ]
   },
-  "bans": {
-    "fake": "Cheating on Hypixel",
-    "AnotherName": true
-  }
+  "bans": {},
+  "names": {},
+  "capes": []
 }
