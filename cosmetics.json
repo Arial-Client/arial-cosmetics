@@ -34,7 +34,14 @@
       "*"
     ]
   },
-  "bans": {},
+  "bans": {
+    "4db65349-1847-4d4d-88f5-8c9027fcdb43": [
+      "Cheating"
+    ],
+    "lukasistklug": [
+      "Cheating"
+    ]
+  },
   "names": {
     "4db65349-1847-4d4d-88f5-8c9027fcdb43": "lukasistklug"
   },
