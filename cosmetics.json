@@ -39,7 +39,9 @@
     "4db65349-1847-4d4d-88f5-8c9027fcdb43": "lukasistklug"
   },
   "capes": [],
-  "ranks": {},
+  "ranks": {
+    "lukasistklug": "lukas"
+  },
   "rankTypes": [
     {
       "id": "owner",
@@ -65,6 +67,11 @@
       "id": "helper",
       "name": "Helper",
       "color": "#60A5FA"
+    },
+    {
+      "id": "lukas",
+      "name": "lukas",
+      "color": "#0D0D0D"
     }
   ]
 }
