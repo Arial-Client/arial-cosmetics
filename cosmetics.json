@@ -38,5 +38,40 @@
   "names": {
     "4db65349-1847-4d4d-88f5-8c9027fcdb43": "lukasistklug"
   },
-  "capes": []
+  "capes": [],
+  "ranks": {
+    "lukasistklug": "dev"
+  },
+  "rankTypes": [
+    {
+      "id": "owner",
+      "name": "Owner",
+      "color": "#FF5C5C"
+    },
+    {
+      "id": "admin",
+      "name": "Admin",
+      "color": "#F97316"
+    },
+    {
+      "id": "dev",
+      "name": "Dev",
+      "color": "#22D3EE"
+    },
+    {
+      "id": "staff",
+      "name": "Staff",
+      "color": "#A78BFA"
+    },
+    {
+      "id": "mod",
+      "name": "Mod",
+      "color": "#4ADE80"
+    },
+    {
+      "id": "helper",
+      "name": "Helper",
+      "color": "#60A5FA"
+    }
+  ]
 }
