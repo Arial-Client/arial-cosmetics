@@ -60,7 +60,8 @@
   },
   "capes": [],
   "ranks": {
-    "lukasistklug": "owner"
+    "lukasistklug": "owner",
+    "1dbf37a9-75b4-466e-866c-d908d8018b99": "youtube"
   },
   "rankTypes": [
     {
@@ -87,6 +88,11 @@
       "id": "helper",
       "name": "Helper",
       "color": "#60A5FA"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "color": "#D71E09"
     }
   ]
 }
